@@ -1,0 +1,5 @@
+<?php
+
+calculerDistance();
+
+estimerPrix();

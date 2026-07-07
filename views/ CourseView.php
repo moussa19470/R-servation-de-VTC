@@ -1,0 +1,7 @@
+<?php
+
+saisirCourse();
+
+afficherPrix();
+
+afficherConfirmation();
